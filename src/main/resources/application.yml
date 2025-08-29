@@ -1,0 +1,15 @@
+app:
+  name: "Sai Mounika"
+  regNo: "22BCE20165"
+  email: "yaddalapurisaimounika@gmail.com"
+  finalQuery: "SELECT P.AMOUNT AS SALARY, CONCAT(E.FIRST_NAME, ' ', E.LAST_NAME) AS NAME, TIMESTAMPDIFF(YEAR, E.DOB, CURDATE()) AS AGE, D.DEPARTMENT_NAME FROM PAYMENTS P JOIN EMPLOYEE E ON P.EMP_ID = E.EMP_ID JOIN DEPARTMENT D ON E.DEPARTMENT = D.DEPARTMENT_ID WHERE DAY(P.PAYMENT_TIME) <> 1 ORDER BY P.AMOUNT DESC LIMIT 1;"
+
+
+bfhl:
+  baseUrl: "https://bfhldevapigw.healthrx.co.in"
+  generatePath: "/hiring/generateWebhook/JAVA"
+  submitPath: "/hiring/testWebhook/JAVA"
+
+logging:
+  level:
+    root: INFO
